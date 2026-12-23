@@ -22,7 +22,7 @@ const INCLUSIONS = [
 const REGULAR = [
   { name: "Foundation Trader", price: "₹4,999" },
   { name: "Professional Trader", price: "₹9,999" },
-  { name: "Elite Trader", price: "₹19,999" },
+  { name: "Elite Trader", price: "₹14,999" },
 ];
 
 export function Offer() {
