@@ -23,8 +23,8 @@ export function FinalCTA() {
             <div className="grid gap-4 md:grid-cols-3">
               {[
                 { label: "All Three Packages", value: 4999, sub: "ALL THREE PACKAGES", highlight: false },
-                { label: "Add the Complete Certificate Combo", value: 3999, sub: "ADD THE COMPLETE CERTIFICATE COMBO", highlight: false },
-                { label: "Complete Training + Certificates", value: 8998, sub: "COMPLETE TRAINING + CERTIFICATES", highlight: true },
+                { label: "Add the Complete Certificate Combo", value: 1050, sub: "ADD THE COMPLETE CERTIFICATE COMBO", highlight: false },
+                { label: "Complete Training + Certificates", value: 6049, sub: "COMPLETE TRAINING + CERTIFICATES", highlight: true },
               ].map((p, i) => (
                 <div
                   key={p.sub}
