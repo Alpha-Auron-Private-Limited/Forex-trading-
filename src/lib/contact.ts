@@ -30,7 +30,7 @@ export const formatINR = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
 export const ADMISSION_OPTIONS = [
   "January Training Package – ₹4,999",
-  "January Training + Certificate Combo – ₹8,998",
+  "January Training + Certificate Combo – ₹6,049",
 ] as const;
 
 export const EXPERIENCE_OPTIONS = ["Complete Beginner", "Basic Knowledge", "Intermediate", "Experienced"] as const;
