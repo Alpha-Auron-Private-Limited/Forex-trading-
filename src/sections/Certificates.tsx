@@ -339,11 +339,11 @@ function PricingCards() {
               </div>
               <div className="flex justify-between text-mist">
                 <span>Certificate combo</span>
-                <span className="font-semibold text-white">₹3,999</span>
+                <span className="font-semibold text-white">₹1,050</span>
               </div>
               <div className="flex items-center justify-between border-t border-white/10 pt-3">
                 <span className="font-bold uppercase tracking-wider text-crimson">Total</span>
-                <span className="font-display text-3xl font-extrabold text-white">₹8,998 ONLY</span>
+                <span className="font-display text-3xl font-extrabold text-white">₹6,049 ONLY</span>
               </div>
             </div>
             <ul className="mt-7 grid gap-3 text-sm text-mist sm:grid-cols-2">
@@ -364,11 +364,11 @@ function PricingCards() {
               ))}
             </ul>
             <p className="mt-5 text-xs leading-relaxed text-mist">
-              Regular individual value of the seven assessment certificates across all three packages: ₹14,076. January
-              combo price: ₹3,999. ₹3,999 is the additional certificate combo price, not the training fee.
+              Regular individual value of the seven assessment certificates across all three packages: ₹3,150. January
+              combo price: ₹1,050. ₹1,050 is the additional certificate combo price, not the training fee.
             </p>
             <a href="#apply" data-package="combo" className="btn-crimson btn-crimson-pulse mt-auto inline-flex items-center justify-center rounded-full px-6 py-4 text-sm font-bold uppercase tracking-wider">
-              Apply for Complete Combo – ₹8,998
+              Apply for Complete Combo – ₹6,049
             </a>
           </div>
         </div>
