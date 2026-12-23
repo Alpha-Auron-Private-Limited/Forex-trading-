@@ -16,13 +16,13 @@ export const OFFER_DEADLINE = new Date("2026-12-30T23:59:00+05:30");
 export const PRICES = {
   foundation: 4999,
   professional: 9999,
-  elite: 19999,
+  elite: 14999,
   regularCombined: 29997,
   januaryTraining: 4999,
-  januaryCombo: 3999,
-  januaryTotal: 8998,
-  certPerPackage: 4692,
-  certAllPackages: 14076,
+  januaryCombo: 1050,
+  januaryTotal: 6049,
+  certPerPackage: 1050,
+  certAllPackages: 3150,
   certComboMaxCount: 29,
 };
 
