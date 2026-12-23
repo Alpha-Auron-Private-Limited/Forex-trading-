@@ -385,7 +385,7 @@ export const PACKAGES: Pkg[] = [
     number: "PACKAGE 03",
     name: "Elite Trader",
     level: "Level 03 · Institutional Pathway",
-    price: 19999,
+    price: 14999,
     core: "Institutional Concepts, Strategy Mastery, Personal Trading Model & Prop Firm Mentorship.",
     ideal: "Includes the Professional Trader curriculum and four additional elite modules.",
     includes: "Professional Trader + Modules 09 – 12",
@@ -471,13 +471,13 @@ export const FREE_CERTIFICATES = [
 ];
 
 export const PAID_CERTIFICATES = [
-  { title: "Course Completion Certificate", price: 499 },
-  { title: "Certificate of Achievement", price: 399 },
-  { title: "Skill Proficiency Certificate", price: 799 },
-  { title: "Project Completion Certificate", price: 499 },
-  { title: "Certificate of Competency", price: 999 },
-  { title: "Certificate of Excellence", price: 499 },
-  { title: "Professional Development Certificate", price: 999 },
+  { title: "Course Completion Certificate", price: 150 },
+  { title: "Certificate of Achievement", price: 150 },
+  { title: "Skill Proficiency Certificate", price: 150 },
+  { title: "Project Completion Certificate", price: 150 },
+  { title: "Certificate of Competency", price: 150 },
+  { title: "Certificate of Excellence", price: 150 },
+  { title: "Professional Development Certificate", price: 150 },
 ];
 
 export const WHY_CHOOSE = [
@@ -565,7 +565,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What is the certificate combo price?",
-    a: "₹3,999 for the assessment certificate combo covering all three package levels.",
+    a: "₹1,050 for the assessment certificate combo covering all three package levels.",
   },
   {
     q: "How many certificates are available?",
