@@ -341,7 +341,7 @@ export function Apply() {
             <p className="text-xs font-bold uppercase tracking-wider text-crimson">Admission options</p>
             <ul className="mt-3 space-y-2 text-sm text-white/90">
               <li className="flex justify-between gap-4"><span>Training Package</span><strong>₹4,999</strong></li>
-              <li className="flex justify-between gap-4"><span>Training + Certificate Combo</span><strong>₹8,998</strong></li>
+              <li className="flex justify-between gap-4"><span>Training + Certificate Combo</span><strong>₹6,049</strong></li>
             </ul>
             <p className="mt-3 text-xs text-mist">Offer valid till 30 December 2026, 11:59 PM IST.</p>
           </div>
