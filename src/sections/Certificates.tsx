@@ -213,7 +213,7 @@ export function ComboOffer() {
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-crimson">Special January combo</p>
               <div className="mt-5 flex flex-wrap items-end gap-3">
                 <span className="font-display text-6xl font-extrabold leading-none text-white price-glow sm:text-7xl">
-                  ₹<CountUp to={3999} duration={2000} />
+                  ₹<CountUp to={3150} duration={2000} />
                 </span>
                 <span className="pb-2 font-display text-xl font-bold text-crimson">ONLY</span>
               </div>
